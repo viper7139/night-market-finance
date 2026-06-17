@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+.remotion/
+
+# Chrome
+.chrome/
+
+# IDE
+.idea/workspace.xml
+.idea/tasks.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+*.png
+*.docx
+*.txt
+bird_flying*.mp4
+bird_still*.png
+baidu*.png
+puhui*.png
+baike*.txt
+search_result*.txt
+baike_output*.txt
+analysis_output*.txt

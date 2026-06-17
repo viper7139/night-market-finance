@@ -1,0 +1,14 @@
+{
+  "name": "night-market-video",
+  "version": "1.0.0",
+  "description": "Night market finance analysis video",
+  "scripts": {
+    "render": "remotion render src/index.ts",
+    "remotion": "remotion",
+    "studio": "remotion studio src/index.ts"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.478"
+  },
+  "main": "src/index.ts"
+}
